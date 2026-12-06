@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tekwani Travels - flight enquiries, hotels, cabs and pilgrimage travel from Mandi Adampur, Hisar.">
+<title>Flights | Tekwani Travels</title>
+<style>
+:root{--navy:#142c4d;--blue:#245b91;--orange:#e87835;--ink:#202b38;--muted:#687587;--line:#e2e8ef;--bg:#f4f7fb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.topline{background:var(--navy);color:#eaf1f8;font-size:12px;padding:8px 0}.topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:25px;font-weight:800;color:var(--navy);letter-spacing:-.7px}.logo span{color:var(--orange)}
+nav{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:600;color:#39495d}nav a{padding:29px 0;border-bottom:3px solid transparent}nav a.active{color:var(--blue);border-color:var(--orange)}nav a:hover{color:var(--orange)}
+.call{background:var(--orange);color:white;padding:11px 16px;border-radius:5px;font-size:13px;font-weight:700;white-space:nowrap}
+main{padding:34px 0 52px}.heading{margin:0 0 19px}.heading h1{font-size:30px;color:var(--navy);margin:0 0 6px}.heading p{margin:0;color:var(--muted);font-size:14px}
+.booking{background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 5px 18px rgba(22,46,74,.06);overflow:hidden}
+.booking-top{padding:18px 22px 0;border-bottom:1px solid var(--line)}.trip-tabs{display:flex;gap:26px}
+.trip-tabs button{border:0;background:none;padding:0 0 15px;font-size:14px;font-weight:700;color:#6b7888;cursor:pointer;border-bottom:3px solid transparent}
+.trip-tabs button.selected{color:var(--blue);border-color:var(--orange)}
+.form-area{padding:22px}.fields{display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1fr 1.3fr;gap:10px}
+.field{border:1px solid #dce3eb;border-radius:6px;padding:10px 12px;min-width:0;background:white}.field label{display:block;font-size:11px;color:#748195;margin-bottom:6px;font-weight:700;text-transform:uppercase;letter-spacing:.3px}
+.field input,.field select{width:100%;border:0;outline:0;background:transparent;font-size:14px;color:var(--ink);font-family:inherit;min-width:0}.hidden{display:none!important}
+.form-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:18px}
+.fare-types{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-size:12px;color:#526174}.fare-types strong{color:#34445a}.fare-types label{display:flex;gap:5px;align-items:center}
+.submit{border:0;background:var(--orange);color:#fff;border-radius:5px;padding:13px 23px;font-weight:800;cursor:pointer}.submit:hover,.call:hover{background:#cc6125}
+.notice{font-size:11px;color:#7a8797;margin:13px 0 0}
+.section{margin-top:32px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.section h2{font-size:21px;color:var(--navy);margin:0}.section-head p{font-size:12px;color:var(--muted);margin:0}
+.routes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.route{background:#fff;border:1px solid var(--line);border-radius:7px;padding:16px}.route b{display:block;color:var(--navy);font-size:14px}.route span{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.quick{background:#fff;border:1px solid var(--line);border-radius:7px;padding:19px}.quick h3{margin:0 0 6px;color:var(--navy);font-size:17px}.quick p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}.quick a{display:inline-block;margin-top:12px;color:var(--blue);font-size:13px;font-weight:700}
+.contact{background:#eaf0f6;border-radius:8px;padding:22px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.contact h2{margin:0 0 6px;color:var(--navy);font-size:20px}.contact p{margin:0;color:#5d6d80;font-size:13px;line-height:1.6}
+footer{background:#122843;color:#dce5ef;padding:30px 0 18px}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footbrand{font-size:22px;font-weight:800;color:white}.footbrand span{color:#f39a62}.foot p,.foot a{font-size:12px;color:#c0ccda;line-height:1.8}.foot h4{margin:2px 0 9px;color:white;font-size:13px}.footlinks{display:grid;gap:4px}.copyright{border-top:1px solid #31445d;margin-top:22px;padding-top:14px;color:#9fb0c3;font-size:11px}
+@media(max-width:850px){nav{gap:14px}.fields{grid-template-columns:repeat(2,1fr)}.fields .field:last-child{grid-column:span 2}.routes{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.head{padding:15px 0;align-items:flex-start;flex-direction:column}.head nav{width:100%;overflow-x:auto;gap:20px}.head nav a{padding:7px 0 10px;white-space:nowrap}.head .call{display:none}.heading h1{font-size:25px}.form-area{padding:14px}.fields{grid-template-columns:1fr}.fields .field:last-child{grid-column:auto}.trip-tabs{gap:20px}.form-bottom{align-items:flex-start;flex-direction:column}.submit{width:100%}.routes,.quick-grid,.footgrid{grid-template-columns:1fr}.topline .wrap{justify-content:center}}
+</style></head><body>
+<div class="topline"><div class="wrap"><span>Local travel assistance from Mandi Adampur, Hisar</span><span>Call: +91 83980 26529</span></div></div>
+<header><div class="wrap head">
+<a class="logo" href="#home">Tekwani <span>Travels</span></a>
+<nav aria-label="Main navigation"><a class="active" href="#flights">Flights</a><a href="#hotels">Hotels</a><a href="#holidays">Holidays</a><a href="#cabs">Cabs</a><a href="#pilgrimage">Pilgrimage</a></nav>
+<a class="call" href="tel:+918398026529">Call Us</a></div></header>
+<main id="home" class="wrap">
+<div class="heading" id="flights"><h1>Domestic and International Flights</h1><p>Share your travel details with us and our team will help you with your flight enquiry.</p></div>
+<section class="booking" aria-label="Flight enquiry form">
+<div class="booking-top"><div class="trip-tabs">
+<button type="button" class="selected" data-trip="one">One Way</button><button type="button" data-trip="round">Round Trip</button><button type="button" data-trip="multi">Multi City</button>
+</div></div>
+<form class="form-area" id="flightForm"><div class="fields">
+<div class="field"><label for="from">From</label><input id="from" required placeholder="City or airport"></div>
+<div class="field"><label for="to">To</label><input id="to" required placeholder="City or airport"></div>
+<div class="field"><label for="depart">Departure</label><input id="depart" type="date" required></div>
+<div class="field hidden" id="returnWrap"><label for="return">Return</label><input id="return" type="date"></div>
+<div class="field"><label for="travellers">Travellers</label><select id="travellers"><option>1 Traveller</option><option>2 Travellers</option><option>3 Travellers</option><option>4 Travellers</option><option>5 Travellers</option><option>6+ Travellers</option></select></div>
+<div class="field"><label for="class">Travel Class</label><select id="class"><option>Economy</option><option>Premium Economy</option><option>Business</option><option>First Class</option></select></div>
+</div><div class="form-bottom">
+<div class="fare-types"><strong>Fare type:</strong><label><input type="radio" name="fare" value="Regular" checked> Regular</label><label><input type="radio" name="fare" value="Student"> Student</label><label><input type="radio" name="fare" value="Senior Citizen"> Senior Citizen</label></div>
+<button class="submit" type="submit">SEND FLIGHT ENQUIRY</button></div>
+<p class="notice">This form sends an enquiry to Tekwani Travels on WhatsApp. It does not display live fares or issue tickets online.</p>
+</form></section>
+<section class="section"><div class="section-head"><h2>Popular Flight Routes</h2><p>Ask us for availability and current fares.</p></div>
+<div class="routes"><div class="route"><b>Delhi → Mumbai</b><span>Domestic route</span></div><div class="route"><b>Delhi → Bengaluru</b><span>Domestic route</span></div><div class="route"><b>Delhi → Goa</b><span>Domestic route</span></div><div class="route"><b>Delhi → Dubai</b><span>International route</span></div></div></section>
+<section class="section" id="hotels"><div class="section-head"><h2>Other Travel Services</h2><p>Contact us to discuss your requirements.</p></div>
+<div class="quick-grid">
+<div class="quick"><h3>Hotel & Accommodation</h3><p>Ask about stay arrangements for your destination and travel dates.</p><a href="https://wa.me/918398026529?text=Hello%20Tekwani%20Travels%2C%20I%20want%20to%20enquire%20about%20hotel%20accommodation." target="_blank" rel="noopener">Enquire about hotels →</a></div>
+<div class="quick" id="holidays"><h3>Holiday & Pilgrimage Trips</h3><p>Travel arrangements for Vrindavan, Haridwar, Salasar, Khatu Shyam and Ramdevra.</p><a href="https://wa.me/918398026529?text=Hello%20Tekwani%20Travels%2C%20I%20want%20to%20enquire%20about%20a%20pilgrimage%20trip." target="_blank" rel="noopener">Enquire about a trip →</a></div>
+<div class="quick" id="cabs"><h3>Cab & Transportation</h3><p>Discuss pickup, drop and vehicle arrangements for your journey.</p><a href="https://wa.me/918398026529?text=Hello%20Tekwani%20Travels%2C%20I%20want%20to%20enquire%20about%20transportation." target="_blank" rel="noopener">Enquire about transport →</a></div>
+</div></section>
+<section class="section" id="pilgrimage"><div class="contact"><div><h2>Need help planning your journey?</h2><p>Speak directly with Ranbir Tekwani for travel enquiries and arrangements.</p></div><a class="call" href="https://wa.me/918398026529" target="_blank" rel="noopener">WhatsApp Tekwani Travels</a></div></section>
+</main>
+<footer><div class="wrap"><div class="footgrid">
+<div class="foot"><div class="footbrand">Tekwani <span>Travels</span></div><p>Your local travel contact in Mandi Adampur for flight enquiries, transport, accommodation and pilgrimage trips.</p></div>
+<div class="foot"><h4>Quick Links</h4><div class="footlinks"><a href="#flights">Flights</a><a href="#hotels">Hotels</a><a href="#holidays">Holidays</a><a href="#cabs">Cabs</a><a href="#pilgrimage">Pilgrimage Trips</a></div></div>
+<div class="foot"><h4>Contact</h4><p><strong>Owner:</strong> Ranbir Tekwani<br><strong>Phone:</strong> +91 83980 26529<br><strong>Address:</strong> 267, Boga Market,<br>Mandi Adampur, Hisar – 125052</p><a href="https://www.google.com/maps/search/?api=1&query=267+Boga+Market+Mandi+Adampur+Hisar+125052" target="_blank" rel="noopener">View address on map</a></div>
+</div><div class="copyright">© 2026 Tekwani Travels. All rights reserved.</div></div></footer>
+<script>
+const tabs=[...document.querySelectorAll('.trip-tabs button')], returnWrap=document.getElementById('returnWrap'), returnInput=document.getElementById('return');let tripType='one';
+tabs.forEach(btn=>btn.addEventListener('click',()=>{tabs.forEach(t=>t.classList.remove('selected'));btn.classList.add('selected');tripType=btn.dataset.trip;returnWrap.classList.toggle('hidden',tripType==='one');returnInput.required=tripType==='round';}));
+document.getElementById('flightForm').addEventListener('submit',e=>{e.preventDefault();const from=document.getElementById('from').value.trim(),to=document.getElementById('to').value.trim(),depart=document.getElementById('depart').value,ret=returnInput.value,travellers=document.getElementById('travellers').value,travelClass=document.getElementById('class').value,fare=document.querySelector('input[name="fare"]:checked').value,type=tripType==='one'?'One Way':tripType==='round'?'Round Trip':'Multi City';const message=`Hello Tekwani Travels, I would like a flight enquiry.\nTrip: ${type}\nFrom: ${from}\nTo: ${to}\nDeparture: ${depart}\n${tripType==='round'?'Return: '+ret+'\n':''}Travellers: ${travellers}\nClass: ${travelClass}\nFare type: ${fare}`;window.open('https://wa.me/918398026529?text='+encodeURIComponent(message),'_blank','noopener');});
+</script></body></html>
